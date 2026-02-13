@@ -1,0 +1,11 @@
+test_name,cost
+Voltage Withstand Test,500.00
+Insulation Resistance Test,300.00
+Tensile Strength Test,450.00
+Thermal Aging Test,800.00
+Flexibility Test,250.00
+Flame Retardancy Test,600.00
+Shielding Effectiveness Test,700.00
+Continuity Test,100.00
+Abrasion Resistance Test,350.00
+Cold Bend Test,400.00

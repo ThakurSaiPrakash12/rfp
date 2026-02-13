@@ -1,0 +1,43 @@
+2025-12-19 14:39:41.892508: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-12-19 14:39:44.434919: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+C:\Users\thaku\Desktop\rfp server\Server\tools\mock_data.py:235: LangChainDeprecationWarning: The class `HuggingFaceEmbeddings` was deprecated in LangChain 0.2.2 and will be removed in 1.0. An updated version of the class exists in the `langchain-huggingface package and should be used instead. To use it run `pip install -U `langchain-huggingface` and import as `from `langchain_huggingface import HuggingFaceEmbeddings``.
+  embeddings_model = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
+WARNING:tensorflow:From C:\Users\thaku\AppData\Local\Programs\Python\Python312\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+============================================================
+[*] Initializing Agentic RFP Response System...
+============================================================
+[+] Created RFP: rfp-1766135373
+
+[1/4] Checking Vector Database...
+Dropped existing collection: oem_products
+Created collection: oem_products
+Generating embeddings locally (this is free)...
+Inserted 10 records into oem_products
+✓ Vector DB initialized with electrical cable products
+
+[2/4] Building Agent Graph...
+✓ Agent graph ready (Sales → Technical → Pricing)
+
+[3/4] Running Workflow...
+   Processing 1 RFP source(s)...
+   [1] https://gist.githubusercontent.com/ThakurSaiPrakash12/e3f25311ae4de082b9200007c097caf4/raw/5024a1a4c06f61e04d9b8d01dfeb0dbd27a9f606/rfp_network_datacenter.md
+
+[~] Starting agent execution...
+Sales Agent: Processing 1 URLs...
+Sales Agent: Date filter = within next 90 days
+Sales Agent: Scraping https://gist.githubusercontent.com/ThakurSaiPrakash12/e3f25311ae4de082b9200007c097caf4/raw/5024a1a4c06f61e04d9b8d01dfeb0dbd27a9f606/rfp_network_datacenter.md...
+Sales Agent: ✓ Valid RFP found: 'Request for Proposal: Data Center Network Cabling Infrastructure' (Due: 2026-03-10)
+
+Sales Agent: Selected RFP: 'Request for Proposal: Data Center Network Cabling Infrastructure'
+Tech Agent: Parsing requirements...
+Pricing Agent [Enhanced]: Starting pricing calculation with historical context...
+
+[4/4] Workflow Complete. Generating Report...
+❌ Process Failed: No technical proposal to price.
+
+✅ Report successfully saved to: final_proposal.md
+
+============================================================
+[OK] RFP Analysis Complete! ID: rfp-1766135373
+============================================================
